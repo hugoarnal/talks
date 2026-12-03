@@ -84,3 +84,83 @@
     ]
   )
 ]
+
+#slide[
+  == Terminologie
+
+  #set align(horizon)
+  #set text(size: 20pt)
+  *Dépôt (repository)* = dépôt ou réside le code que l'on écrit \
+  // TODO: peut être un peu trop pour un talk de présentation de git
+  //
+  // Forge = endroit communautaire où l'on pousse notre code (au déla d'un simple serveur git) \
+  *Commit* = une modification du code \
+  *Remote* = serveur où réside votre dépôt (github.com, gitlab.com...) \
+]
+
+#slide[
+  == Configuration
+
+  `.gitconfig`
+
+  ```sh
+  $ git config --global user.name
+  Alice Dupont
+  $ git config --global user.email
+  alice.dupont@vrai-email.com
+  $ git show
+  commit <X> (HEAD -> main)
+  Author: Alice Dupont <alice.dupont@vrai-email.com>
+  ```
+
+  \
+  #text("Il existe de nombreuses options, certaines très utiles, renseignez vous!", size: 16pt)
+]
+
+#slide[
+  == Configuration
+
+  Authentification
+
+  #set align(horizon)
+  #set align(center)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #text([*SSH* (recommended)], size: 32pt)
+
+      Usually, easier & safer to setup.
+    ],
+    [
+      #text([*HTTPS*], size: 32pt)
+    ]
+  )
+]
+
+#slide[
+  == Initialisation
+
+  Créer son dépôt local
+
+  #set align(horizon)
+  ```sh
+  $ mkdir my-awesome-project && cd my-awesome-project
+  $ git init
+  Initialized empty Git repository in /my-awesome-project/.git/
+  ```
+]
+
+#slide[
+  == Initialisation
+
+  Récuperer son dépôt depuis une remote
+
+  #set align(horizon)
+  ```sh
+  $ git clone git@github.com:hugoarnal/talks.git
+  # git@github.com: indicates that this is a clone via SSH
+  Cloning into 'talks'...
+  remote: ...
+  ```
+]

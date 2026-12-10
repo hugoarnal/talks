@@ -164,3 +164,42 @@
   remote: ...
   ```
 ]
+
+#slide[
+  == Commit
+
+  C'est quoi?
+
+  #set align(horizon)
+  ```sh
+  $ git show --summary
+  commit f3efb355be62034fd44a2ecf7cf910322c5e0a8c
+         ^
+         SHA-1 (ou SHA-256)
+  ```
+]
+
+#slide[
+  == Commit
+
+  Il faut en faire souvent...
+
+  #set align(horizon)
+  #set text(size: 20pt)
+  ```sh
+  $ git log --pretty=oneline --format="%h (%ad) %s" --date=relative
+  c001beef (1 hour ago) finish project
+  deadc0de (14 days ago) start project
+  ```
+]
+
+#slide[
+  == Commit
+
+  ... et qu'ils soient clairs!
+
+  #set align(center)
+  #set text(size: 20pt)
+  #image("assets/conventional-commits-homepage.webp", width: 300pt)
+  Conventional Commits: #link("https://www.conventionalcommits.org/")
+]

@@ -212,3 +212,60 @@
   #image("assets/conventional-commits-homepage.webp", width: 300pt)
   Conventional Commits: #link("https://www.conventionalcommits.org/")
 ]
+
+#slide[
+  == Branches
+
+  Toujours une branche principale
+
+  #set align(horizon)
+  #set align(center)
+  #image("assets/branches-github.webp", width: 300pt)
+]
+
+#slide[
+  == Branches
+
+  Dérivation!
+
+  ```sh
+  $ git branch
+  * main
+  $ git branch my-new-feature
+  $ git branch
+  * main
+    my-new-feature
+  $ git switch my-new-feature
+  $ git branch
+    main
+  * my-new-feature
+  ```
+]
+
+#slide[
+  == Branches
+
+  Dérivation!
+
+  ```sh
+  $ git branch
+  * main
+  $ git branch my-new-feature
+  $ git branch
+  * main
+    my-new-feature
+  $ git switch my-new-feature
+  $ git branch
+    main
+  * my-new-feature
+  ```
+]
+
+#slide[
+  == Branches
+
+  Fusion!
+
+  #set align(center)
+  #image("assets/merge.webp", width: 200pt)
+]

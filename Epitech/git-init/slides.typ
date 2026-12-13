@@ -351,3 +351,37 @@
   #set align(horizon)
   #image("assets/cs2-action.webp", width: 500pt)
 ]
+
+#slide[
+  = Résumé
+
+  #set align(horizon)
+  - Faites des branches si vous êtes plusieurs (même tout seul, vous pouvez :))
+  - Committez souvent!
+  - Apprenez à résoudre des conflits
+  - #text("Plus vous êtes, plus il est pratique de faire review vos branches par d'autres (PRs)", size: 20pt)
+  - Les GitHub Actions sont utiles! (et souvent gratuites)
+]
+
+#slide[
+  = Plus loin?
+
+  #set text(size: 20pt)
+  #set align(horizon)
+  - `git rebase`, la meilleure manière de gérer ses commits
+  - "Git Cheat Sheet": #link("https://git-scm.com/cheat-sheet")
+  - `git blame`: qui a cassé quoi et quand?
+  - `git bisect`: quel commit a cassé cela?
+  - Footers dans les commits (`Co-authored-by`, `Assisted-by`, `Closes`, `Related`)
+  - `git commit --amend`: j'ai oublié quelque chose dans le commit précédent!
+  - "Forking": dériver / contribuer sur le dépôt de quelqu'un d'autre
+  - Configurer votre git: #link("https://jvns.ca/blog/2024/02/16/popular-git-config-options/")["jvns.ca Popular git config options"]
+]
+
+#slide[
+  == Slides
+
+  #set align(horizon)
+  #set align(center)
+  https://github.com/hugoarnal/talks
+]

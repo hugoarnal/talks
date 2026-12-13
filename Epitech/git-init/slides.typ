@@ -302,3 +302,32 @@
 
   Il faut maintenant résoudre le conflit, puis push ;)
 ]
+
+#slide[
+  = GitHub
+
+  Pull Requests
+
+  #set align(center)
+  #image("assets/pr-new-feature.webp", width: 380pt)
+]
+
+#slide[
+  = GitHub
+
+  Pull Requests
+
+  #set align(center)
+  #set align(horizon)
+  #image("assets/pr-suggestion.webp", width: 600pt)
+]
+
+#slide[
+  = GitHub
+
+  Pull Requests
+
+  #set align(center)
+  #set align(horizon)
+  #image("assets/pr-review.webp", width: 350pt)
+]

@@ -331,3 +331,23 @@
   #set align(horizon)
   #image("assets/pr-review.webp", width: 350pt)
 ]
+
+#slide[
+  = GitHub
+
+  GitHub Actions
+
+  #set align(center)
+  #set align(horizon)
+  #image("assets/github-actions.webp", width: 600pt)
+]
+
+#slide[
+  = GitHub
+
+  GitHub Actions \#ad
+
+  #set align(center)
+  #set align(horizon)
+  #image("assets/cs2-action.webp", width: 500pt)
+]

@@ -1,7 +1,16 @@
 #import "@preview/polylux:0.4.0": *
 #import "@preview/h-graph:0.1.0": *
 
-#set page(paper: "presentation-16-9")
+#set page(
+  paper: "presentation-16-9",
+  numbering: "1",
+  number-align: bottom + right,
+  footer: context [
+    #set align(right)
+    #set text(15pt)
+    #counter(page).display()
+  ]
+)
 #set text(size: 25pt, font: "JetBrains Mono")
 
 #slide[

@@ -26,11 +26,9 @@
 
       Hugo ARNAL
     ],
-    // TODO: add a logo here
-    //
-    // figure(
-      // image("./assets/.webp", height: 320pt)
-    // )
+    figure(
+      image("./assets/git-bob.webp", height: 300pt)
+    )
   )
 ]
 

@@ -269,3 +269,36 @@
   #set align(center)
   #image("assets/merge.webp", width: 200pt)
 ]
+
+#slide[
+  == Problèmes
+
+  #text("Edition du même fichier peut causer des problèmes...", size: 16pt)
+
+  #set align(horizon)
+  ```sh
+  $ cat README.md
+  <<<<<<< HEAD
+  Bonjour monde!
+  =======
+  Bonjour à tout le monde!
+  >>>>>>> my-new-feature
+  ```
+]
+
+#slide[
+  == Problèmes
+
+  #text("Commit alors que votre mate a push sur la même branche...", size: 16pt)
+
+  #set align(horizon)
+  ```sh
+  $ git commit -m "readme"
+  $ git push
+  To <remote>
+  ! [rejected]        main -> main (fetch first)
+  $ git pull
+  ```
+
+  Il faut maintenant résoudre le conflit, puis push ;)
+]

@@ -24,4 +24,4 @@ include:Epitech/patches/0001-ref-separate-Fruit-Pad-from-script.js.patch
 
 # git-init talk
 compilation:Epitech/git-init/:slides.pdf
-include:Epitech/patches/slides.pdf
+include:Epitech/git-init/slides.pdf
